@@ -1,0 +1,14 @@
+,Question,Test,Statistic,Effect,Effect type,p,Min expected,Holm p,Reject null at 0.05
+0,EngagementIndex: converted vs non-converted,Mann–Whitney U,4387816.0,0.26671686016568463,rank-biserial,4.363585158148275e-42,,5.672660705592757e-41,True
+1,EmailClicks: converted vs non-converted,Mann–Whitney U,4250831.0,0.22717071486474305,rank-biserial,2.6826804335670535e-31,,3.2192165202804646e-30,True
+2,TimeOnSite: converted vs non-converted,Mann–Whitney U,4253146.0,0.2278390312962626,rank-biserial,3.5716156332938776e-31,,3.9287771966232655e-30,True
+3,EmailOpens: converted vs non-converted,Mann–Whitney U,4223012.0,0.21913965879198405,rank-biserial,4.943998486847561e-29,,4.943998486847561e-28,True
+4,AdSpend: converted vs non-converted,Mann–Whitney U,4220871.0,0.21852157435142994,rank-biserial,8.253685131379721e-29,,7.428316618241749e-28,True
+5,PagesPerVisit: converted vs non-converted,Mann–Whitney U,4089538.0,0.1806071026880467,rank-biserial,3.417653778140699e-20,,2.7341230225125594e-19,True
+6,Campaign type vs actual conversion,Chi-square,84.45439577326073,0.10274628689961303,Cramer's V,3.3983347098681334e-18,240.4545,2.3788342969076933e-17,True
+7,WebsiteVisits: converted vs non-converted,Mann–Whitney U,3941646.0,0.137912219884478,rank-biserial,2.0597452533487745e-12,,1.2358471520092646e-11,True
+8,AdSpend vs ConversionRate,Spearman,-0.020086208751347014,-0.020086208751347014,rho,0.07242049648810224,,0.3621024824405112,False
+9,Income vs PreviousPurchases,Spearman,-0.011848025662804804,-0.011848025662804804,rho,0.2893306072886714,,1.0,False
+10,AdSpend vs ClickThroughRate,Spearman,-0.00851961207843144,-0.00851961207843144,rho,0.44611251417516395,,1.0,False
+11,Income vs LoyaltyPoints,Spearman,-0.007084903563742875,-0.007084903563742875,rho,0.5263406155791838,,1.0,False
+12,Channel vs actual conversion,Chi-square,2.7848540643624053,0.018657619302721896,Cramer's V,0.5944499903760994,187.5965,1.0,False
